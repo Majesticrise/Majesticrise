@@ -35,7 +35,11 @@
 
 ### 🏷️ Most Used Languages
 
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=Majesticrise&layout=compact&langs_count=8&theme=radical)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Majesticrise&layout=compact&langs_count=8&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Majesticrise&layout=compact&langs_count=8&theme=default">
+  <img alt="Top Langs" src="https://github-stats-extended.vercel.app/api/top-langs?username=Majesticrise&layout=compact&langs_count=8&theme=default">
+</picture>
 
 ---
 
@@ -81,11 +85,8 @@
 
 | Project | Stack | Notes |
 |---|---|---|
-| [CheckProxy](https://github.com/Majesticrise/CheckProxy) | Java | Early-stage CLI proxy checker with tabular output |
-| [WifiRoam](https://github.com/Majesticrise/WifiRoam) | C# / Avalonia | Desktop Wi-Fi roaming tool with GitHub-release updater; experimental |
 | [SeedCracker](https://github.com/Majesticrise/SeedCracker) | Java | Minecraft seed cracking experiment (public) |
 | [OpenCodeProxy](https://github.com/Majesticrise/OpenCodeProxy) | Rust | Archived — OpenAI-compatible reverse proxy; kept for reference |
-| TeaCraft | Java | Private Minecraft tea-crafting mod — active development |
 
 ---
 
