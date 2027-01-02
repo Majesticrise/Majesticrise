@@ -7,11 +7,10 @@
 
 ## 👋 Hi, I'm Majesticrise
 
-- 🔭 Currently crafting **Minecraft server tools & plugins** — and occasionally going down the networking rabbit hole.
-- 🦀 Building **OpenCodeProxy**, a Rust-based OpenAI-compatible reverse proxy with proxy-pool management, streaming adaptation, and a built-in dashboard.
-- 🌱 Deep-diving into **asynchronous Java**, **Paper/Folia plugin architecture**, and **network tooling**.
+- 🔭 Currently crafting **Minecraft server tools, protocol proxies, and plugins** — from world export to chat book generation.
+- 🌱 Deep-diving into **Minecraft protocol internals**, **Paper/Folia plugin architecture**, and **network tooling**.
 - 👯 Always eager to team up on interesting **Minecraft**, **automation**, or **developer-tooling** projects.
-- 💬 Ask me about **Python, Java, Paper internals, server monitoring, or proxy/network tools** — I love talking shop.
+- 💬 Ask me about **Python, Java, Paper internals, server monitoring, or Minecraft protocol proxies** — I love talking shop.
 - 📍 Guangzhou, China.
 
 ---
@@ -36,7 +35,7 @@
 
 ### 🏷️ Most Used Languages
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Majesticrise&layout=compact&langs_count=8)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=Majesticrise&layout=compact&langs_count=8&theme=radical)
 
 ---
 
@@ -52,14 +51,14 @@
 
 ## 🧩 Featured Projects
 
-### [OpenCodeProxy](https://github.com/Majesticrise/OpenCodeProxy)
-> A Rust-based OpenAI-compatible reverse proxy for OpenCode Zen, featuring identity/session compatibility, automatic tool injection, proxy-pool health management, streaming adaptation, and a built-in WebUI with persistent metrics.
+### [MinecraftProxy](https://github.com/Majesticrise/MinecraftProxy)
+> A byte-transparent Minecraft Java protocol proxy that passively parses chunk packets and exports traversed worlds as **loadable `.mca` region files**. Supports container contents, entity snapshots, map data, and version-adaptive packet ID resolution without hardcoding.
 >
-> `Rust` `Reverse Proxy` `OpenAI-Compatible` `Networking`  
+> `Python` `Minecraft` `Protocol Proxy` `World Export` `Networking`  
 > **Status:** Active
 
 ### [ServerFinder](https://github.com/Majesticrise/ServerFinder)
-> A high-performance, self-adaptive Minecraft Java server scanner for **authorized testing and server discovery**, with SOCKS5 proxy support, intelligent concurrency tuning, and IP-based result deduplication.
+> A high-performance, self-adaptive Minecraft Java server scanner for **authorized testing and server discovery**, with SOCKS5 proxy fission, intelligent concurrency tuning, and IP-based result deduplication.
 >
 > `Java` `Minecraft` `Network Tools` `Concurrency` `SOCKS5`  
 > **Status:** Active
@@ -84,6 +83,9 @@
 |---|---|---|
 | [CheckProxy](https://github.com/Majesticrise/CheckProxy) | Java | Early-stage CLI proxy checker with tabular output |
 | [WifiRoam](https://github.com/Majesticrise/WifiRoam) | C# / Avalonia | Desktop Wi-Fi roaming tool with GitHub-release updater; experimental |
+| [SeedCracker](https://github.com/Majesticrise/SeedCracker) | Java | Minecraft seed cracking experiment (public) |
+| [OpenCodeProxy](https://github.com/Majesticrise/OpenCodeProxy) | Rust | Archived — OpenAI-compatible reverse proxy; kept for reference |
+| TeaCraft | Java | Private Minecraft tea-crafting mod — active development |
 
 ---
 
@@ -97,9 +99,9 @@
 
 ## ⚠️ A quick note on use
 
-Some projects here involve **network scanning, proxy management, or working with third-party services**. They're meant for **authorized testing, research, and infrastructure you own or have permission to access**. Please respect rate limits and service terms.
+Some projects here involve **network scanning, proxy management, seed cracking, or working with third-party services**. They're meant for **authorized testing, research, and infrastructure you own or have permission to access**. Please respect rate limits and service terms.
 
-I do not condone unauthorized scanning, proxy abuse, or violations of third-party terms.
+I do not condone unauthorized scanning, proxy abuse, seed cracking on servers without explicit permission, or violations of third-party terms.
 
 ---
 
